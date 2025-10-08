@@ -114,11 +114,11 @@ To get a local copy up and running, follow these simple steps.
         ```env
         # Get these from your Firebase project settings
         VITE_FIREBASE_API_KEY=your-firebase-api-key
-VITE_FIREBASE_AUTH_DOMAIN=your-app.firebaseapp.com
-VITE_FIREBASE_PROJECT_ID=your-app-id
-VITE_FIREBASE_STORAGE_BUCKET=your-app.appspot.com
-VITE_FIREBASE_MESSAGING_SENDER_ID=your-sender-id
-VITE_FIREBASE_APP_ID=your-app-id
+        VITE_FIREBASE_AUTH_DOMAIN=your-app.firebaseapp.com
+        VITE_FIREBASE_PROJECT_ID=your-app-id
+        VITE_FIREBASE_STORAGE_BUCKET=your-app.appspot.com
+        VITE_FIREBASE_MESSAGING_SENDER_ID=your-sender-id
+        VITE_FIREBASE_APP_ID=your-app-id
 
 
         # Get this from Google AI Studio
