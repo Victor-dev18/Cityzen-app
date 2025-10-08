@@ -101,7 +101,7 @@ To get a local copy up and running, follow these simple steps.
 
 1.  **Clone the repository:**
     ```sh
-    git clone [YOUR GITHUB REPOSITORY URL HERE]
+    git clone https://github.com/Victor-dev18/Cityzen-app
     cd cityzen-app
     ```
 2.  **Install NPM packages:**
