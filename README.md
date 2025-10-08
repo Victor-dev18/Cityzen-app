@@ -7,7 +7,7 @@
 
 CityZen is a full-stack Progressive Web App (PWA) designed to bridge the gap between citizens and municipal authorities. It provides a transparent, real-time platform for reporting, tracking, and resolving civic issues like potholes, garbage collection delays, and broken streetlights.
 
-**Live Demo:** `[LINK TO YOUR DEPLOYED APP HERE - e.g., on Firebase Hosting]`
+**Live Demo:** https://cityzen-app.onrender.com
 
 ---
 
